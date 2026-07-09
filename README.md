@@ -5,19 +5,32 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=ff7b72&center=true&vCenter=true&width=900&height=44&lines=Full-stack%20developer%20(MERN)%20with%20hands-on%20experience%20in%20real-time%20systems%2C%20payment%20integrations%2C%20and%20cloud%20deployments;Currently%20exploring%20LLMs%2C%20RAG%20pipelines%2C%20and%20agentic%20workflows%20%E2%80%94%20building%20tools%20with%20the%20Gemini%20API%20%26%20LangChain" alt="Typing headlines" />
+  <i>Software Engineer | Building AI-integrated full-stack applications</i>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=24&pause=1000&color=ff7b72&center=true&vCenter=true&width=900&height=44&lines=MERN%20developer%20with%20real-time%20systems%2C%20payments%2C%20and%20cloud%20deployments;Exploring%20LLMs%2C%20RAG%20pipelines%2C%20and%20agentic%20workflows%20with%20Gemini%20%26%20LangChain" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
 
-Final-year CS student &amp; full-stack developer building AI-integrated software | MERN | Exploring LLMs &amp; RAG
+I'm a final-year Computer Science student at Punjab Engineering College (2026), 
+building production-grade full-stack applications and transitioning into 
+AI-integrated software engineering.
 
-🔭 &nbsp;I'm currently working on **Presripto — a full-stack app with Redis caching, rate limiting, and job queues**  
-🌱 &nbsp;I'm currently learning **LLM internals, RAG pipelines, tool/function calling, and agent frameworks (LangChain)**  
-👯 &nbsp;I'm looking to collaborate on **AI-powered developer tools and full-stack projects using LLMs / RAG**  
-🤔 &nbsp;I'm looking for help with **Breaking into AI/ML-focused SDE roles — always open to referrals or interview tips**  
-💬 &nbsp;Ask me about **MERN stack, real-time apps (Socket.io), Razorpay integration, or Gemini API / RAG**  
-⚡ &nbsp;Fun fact: **I once built a real-time chat app with Socket.io before I fully understood WebSockets 😅**
+- 💻 Solid MERN stack foundation across **3 production-grade projects**, including 
+  real-time systems (Socket.io), payment integrations (Razorpay), and 
+  role-based multi-user architectures
+- ☁️ Experienced deploying and scaling apps on **Render, Vercel, and Google Cloud Platform**
+- 🔭 Currently building **Presripto** — enhanced with **Redis caching, rate limiting, 
+  and job queues** for better performance and reliability
+- 🌱 Currently learning **LLM internals, RAG pipelines, tool/function calling, 
+  and agent frameworks (LangChain)** — actively building a toy LangChain agent
+- 🤖 Extending my **Gemini API** experience toward semantic search and RAG-based features
+- 👯 Looking to collaborate on **AI-powered developer tools and full-stack projects using LLMs / RAG**
+- 🤔 Looking for help with **breaking into AI/ML-focused SDE roles** — always open to referrals or interview tips
+- 💬 Ask me about **MERN stack, real-time apps, payment integrations, Docker, or Gemini API / RAG**
+- ⚡ Fun fact: **I once built a real-time chat app with Socket.io before I fully understood WebSockets 😅**
 
 ### 🛠️ Tech Stack
 
